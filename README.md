@@ -1,5 +1,14 @@
 # Apple Stock Price Prediction & Analytics
-Machine learning and deep learning project for analyzing Apple Inc. (AAPL) historical stock prices and predicting the next trading day's closing price.
+A machine learning and deep learning project for analyzing Apple Inc. (AAPL) historical stock prices and predicting the next trading day's closing price.
+## Live Application
+[Open Live Streamlit App](https://apple-stock-price-prediction-by-harsh-kapoor.streamlit.app/)
+## Annotated Jupyter Notebooks
+All notebooks contain step-by-step explanations, code, and analysis.
+1. [01 - Data Ingestion & SQLite Storage](01_Data_Ingestion_Annotated.ipynb)
+2. [02 - Stock Exploratory Data Analysis](02_Stock_EDA_Annotated.ipynb)
+3. [03 - Machine Learning Models](03_ML_Models_Annotated.ipynb)
+4. [04 - SimpleRNN Deep Learning Model](04_RNN_Model_Annotated.ipynb)
+5. [05 - Next Trading Day Prediction](05_Prediction_Annotated.ipynb)
 ## Dataset
 - Company: Apple Inc.
 - Ticker: AAPL
